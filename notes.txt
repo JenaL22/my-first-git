@@ -1,3 +1,5 @@
-base
-local-1
-local-2
+<<<<<<< HEAD
+your local version
+=======
+the version from GitHub
+>>>>>>> (a commit ID or branch name)
